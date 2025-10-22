@@ -1,0 +1,56 @@
+# ========================
+# Java / Maven / Spring Boot
+# ========================
+
+# Compiled class files
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven target directory
+/target/
+
+# Logs
+*.log
+/logs/
+/*.log
+
+# IntelliJ IDEA / Eclipse / VSCode
+.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment & secrets
+.env
+*.env.local
+application-local.properties
+application-secrets.properties
+
+# H2 database files
+/data/*.mv.db
+/data/*.trace.db
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
+
+# Node / frontend builds (nếu có UI tích hợp)
+node_modules/
+dist/
+build/
+
+# Coverage / Reports
+/coverage/
+/reports/
+/test-output/
